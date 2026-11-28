@@ -1,0 +1,10 @@
+{
+  "$comment": "Discovery inputs, chosen by the Curator. channels: trusted Creators (YouTube @handles), 2 quota units each. queries: optional YouTube searches, 100 units each; empty means Creators only.",
+  "channels": [
+    "@danielydesireeoficial",
+    "@marcoysarabachata7104",
+    "@bachata.influence",
+    "@geroymigle"
+  ],
+  "queries": []
+}
