@@ -17,4 +17,4 @@ Nothing runs on a schedule. The Curator uses a hidden `/admin` route on the same
 - The token is the only admin credential. Without it, `/admin` can do nothing. The YouTube and Gemini keys stay in GitHub Actions secrets and never reach the browser.
 - Visitor-specific state (Favorites) lives only on the Visitor's device. Nothing Visitors do can be stored by us.
 - A push made with `GITHUB_TOKEN` doesn't start other workflows, so Discover and Prune end by deploying the site themselves. Admin-page commits made with the Curator's token do start the normal deploy-on-push workflow.
-- Direct links to app pages need a `404.html` copy of the app's `index.html`.
+- The app uses hash routes (`#/admin`), so GitHub Pages needs no `404.html` fallback.
