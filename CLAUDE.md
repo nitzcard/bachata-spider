@@ -8,7 +8,7 @@ Free library of bachata moves, discovered automatically from public videos and r
 - Check: `npm run check` (format + lint + types). There are no tests yet.
 - `scripts/discover.ts` and `scripts/prune.ts` are run by the GitHub workflows and write `data/*.json`; do not hand-edit that data without a reason.
 
-Run `npm run check` before reporting a task complete and paste the output. Lint has 3 existing `set-state-in-effect` warnings; do not add new ones.
+Don't run `npm run check` yourself before committing: the commit gate (`.claude/hooks/gate-commands.txt`) already runs it and blocks the commit if it fails, and the edit hook checks each file as you go. Run it by hand only to reproduce a failure the gate or hook reported. In the report, say the gate passed (or paste what failed). Lint has 3 existing `set-state-in-effect` warnings; do not add new ones.
 
 ## Claude hooks (`.claude/`)
 
